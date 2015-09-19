@@ -1,7 +1,8 @@
 # Paperless One ITSM Dashboard
 ## Wiki
 
-![papone_logo](https://cloud.githubusercontent.com/assets/13622675/9974813/1e26ad12-5ec0-11e5-9199-9f4cfe3f0a54.png) | ![itsm_dash](https://cloud.githubusercontent.com/assets/13622675/9974801/d012fbd0-5ebf-11e5-9a2b-6ce6dabbd582.png)
+![papone_logo](https://cloud.githubusercontent.com/assets/13622675/9974813/1e26ad12-5ec0-11e5-9199-9f4cfe3f0a54.png)
+![itsm_dash](https://cloud.githubusercontent.com/assets/13622675/9974801/d012fbd0-5ebf-11e5-9a2b-6ce6dabbd582.png)
 
 ### Supported tickets
 * **Incident tickets** (Ensure format is IM followed by 8 digits)
